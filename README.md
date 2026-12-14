@@ -1,5 +1,9 @@
 # Ember Banner Tactics
 
+[![make.fun](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/myutan876/ember-banner-tactics/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/myutan876/ember-banner-tactics/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
+
 An original turn-based tactics game in plain static files (canvas, no libraries,
 no network requests). Lead a five-hero squad — Knight, Lancer, Archer, Mage and
 Cleric — across three hand-made stages on a 12×8 grid.
